@@ -1,92 +1,116 @@
-# Craftique – Artisan & Handmade Goods E-commerce Database
 
-A MySQL-based database management project designed to support an e-commerce platform dedicated to artisan and handmade products. Craftique provides a structured database solution for managing customers, sellers, products, inventory, orders, payments, and shipments.
+# 🧶 Craftique
+### 🎨 Artisan & Handmade Goods E-commerce Database
 
-## Overview
+<p align="center">
+  <img src="https://img.shields.io/badge/Project-Craftique-9B6A45?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Database-MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
+  <img src="https://img.shields.io/badge/Tool-phpMyAdmin-6C78AF?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Environment-XAMPP-FB7A24?style=for-the-badge" />
+</p>
 
-Craftique aims to connect local artisans with a broader customer base by providing the database foundation for an online marketplace focused on unique, handcrafted goods.
+<p align="center">
+  <i>Connecting Creativity, Craftsmanship, and Commerce.</i>
+</p>
 
-The project focuses on designing and implementing a relational database using MySQL. It applies core DBMS concepts, including database normalization, primary and foreign keys, stored procedures, triggers, views, and indexing to maintain data consistency and simplify database operations.
+---
 
-## Project Objectives
+## 🌿 Overview
 
-- Design a structured relational database for an artisan-focused e-commerce platform.
-- Manage customers, sellers, products, orders, payments, and inventory.
-- Maintain data integrity through constraints and database triggers.
-- Automate repetitive database operations using stored procedures.
-- Simplify data retrieval and reporting through SQL views.
-- Build a database foundation that can be extended into a complete e-commerce application.
+**Craftique** is a database management project designed for an e-commerce platform dedicated to artisan and handmade products.
 
-## Database Features
+The project aims to bridge the gap between local artisans and customers by creating a structured database system where handmade products, sellers, customers, orders, payments, and inventory can be efficiently managed.
 
-### 1. User and Customer Management
+Built with **MySQL**, Craftique demonstrates practical applications of relational database concepts, including normalization, SQL queries, stored procedures, triggers, views, and indexing.
+
+## 🎯 Project Objectives
+
+- 🛍️ Design a relational database for an artisan-focused e-commerce platform.
+- 👥 Manage customer, seller, and product information efficiently.
+- 📦 Maintain product inventory, orders, and shipment records.
+- 🔐 Ensure data integrity using primary keys, foreign keys, and constraints.
+- ⚙️ Automate repetitive database operations using stored procedures and triggers.
+- 📊 Simplify reporting and data retrieval through SQL views.
+- 🚀 Build a scalable database foundation for future e-commerce development.
+
+## ✨ Key Features
+
+### 👤 Customer & Seller Management
 - Store customer information and contact details.
-- Manage seller information.
+- Manage artisan and seller profiles.
 - Maintain customer addresses.
 - Support user-related notifications.
 
-### 2. Product and Inventory Management
-- Store product details and categories.
-- Manage product stock and inventory locations.
-- Maintain product discounts and coupons.
-- Support product reviews and customer wishlists.
+### 🛒 Product & Inventory Management
+- Organize products by categories.
+- Maintain product descriptions and pricing.
+- Track available stock and inventory locations.
+- Manage discounts and promotional coupons.
+- Support product reviews and wishlists.
 
-### 3. Cart and Order Management
+### 📋 Cart & Order Management
 - Maintain customer cart information.
 - Store order details and order status.
 - Track shipping and expected delivery dates.
 - Associate delivery agents with shipments.
 
-### 4. Payment Management
+### 💳 Payment Management
 - Store payment information.
 - Associate payments with customers and orders.
-- Maintain payment dates and payment modes.
+- Maintain payment dates and payment methods.
 
-### 5. Database Automation
-- Stored procedures for inserting and managing records.
-- Triggers for automated inventory updates and business-rule enforcement.
-- Views for product performance, customer order history, and sales reporting.
+### ⚙️ Database Automation
+- Stored procedures for repetitive database operations.
+- Triggers for automated inventory updates.
+- Views for sales reports and product performance.
+- Constraints to maintain data consistency.
 
-## Database Design
+## 🗂️ Database Design
 
-The database was designed using an Entity-Relationship (ER) diagram and converted into a relational schema.
+The database was designed using an **Entity-Relationship (ER) Diagram** and converted into a relational schema.
 
-The implementation includes the following tables:
+### 📌 Database Tables
 
-| Table | Purpose |
+| Table | Description |
 |---|---|
-| `customer` | Stores customer information |
-| `seller` | Stores artisan and seller details |
-| `product` | Stores product information |
-| `category` | Organizes products into categories |
-| `address` | Maintains customer addresses |
-| `cart` | Stores cart items and quantities |
-| `order` | Maintains customer orders |
-| `payment` | Stores payment records |
-| `inventory` | Tracks product stock |
-| `discount` | Manages product discounts |
-| `coupon` | Stores coupon information |
-| `review` | Maintains product reviews |
-| `feedback` | Stores customer feedback |
-| `wishlist` | Maintains customers' wishlisted products |
-| `shipment` | Tracks shipment information |
-| `delivery_Agent` | Stores delivery agent details |
-| `notification` | Maintains user notifications |
+| `customer` | Customer information |
+| `seller` | Artisan and seller details |
+| `product` | Product information |
+| `category` | Product categories |
+| `address` | Customer addresses |
+| `cart` | Shopping cart records |
+| `order` | Customer orders |
+| `payment` | Payment records |
+| `inventory` | Product stock management |
+| `discount` | Product discounts |
+| `coupon` | Promotional coupons |
+| `review` | Product reviews |
+| `feedback` | Customer feedback |
+| `wishlist` | Wishlisted products |
+| `shipment` | Shipment information |
+| `delivery_Agent` | Delivery agent details |
+| `notification` | User notifications |
 
-The database uses primary keys, foreign keys, unique constraints, and relational relationships to support data consistency and reduce redundancy.
+**Database Design Principles:**
+- Primary Key (PK)
+- Foreign Key (FK)
+- Unique Constraints
+- Relational Integrity
+- Database Normalization
 
-## SQL Implementation
+## 🧠 SQL Implementation
 
-### Stored Procedures
+### 1️⃣ Stored Procedures
 
-Stored procedures were developed to automate repetitive database operations, including:
+Stored procedures were developed to automate repetitive database operations.
 
+**Implemented operations:**
 - Adding new customers.
 - Adding sellers and products.
 - Updating product stock.
 - Generating sales and performance reports.
 
-**Example – AddCustomer Procedure**
+**Example: AddCustomer Procedure**
 
 ```sql
 DELIMITER //
@@ -101,47 +125,37 @@ CREATE PROCEDURE AddCustomer(
 )
 BEGIN
     INSERT INTO customer (
-        First_Name,
-        Last_Name,
-        Email,
-        Phone,
-        Age,
-        DOB
+        First_Name, Last_Name, Email,
+        Phone, Age, DOB
     )
     VALUES (
-        p_FirstName,
-        p_LastName,
-        p_Email,
-        p_Phone,
-        p_Age,
-        p_DOB
+        p_FirstName, p_LastName, p_Email,
+        p_Phone, p_Age, p_DOB
     );
 END //
 
 DELIMITER ;
 ```
 
-### Triggers
+### 2️⃣ Triggers
 
 Triggers were implemented to enforce business rules and automate database updates.
 
-Key use cases include:
+**Key use cases:**
+- 📦 Updating product inventory after an order is placed.
+- 🧮 Maintaining cart totals when items are added or updated.
+- 🛡️ Preventing deletion of products associated with active orders.
 
-- Updating product inventory after an order is placed.
-- Maintaining cart totals when items are added or updated.
-- Preventing deletion of products associated with active orders.
+### 3️⃣ SQL Views
 
-### Views
+Views were created to simplify data retrieval and generate useful reports.
 
-SQL views were created to simplify reporting and data retrieval.
+**Implemented views include:**
+- 📊 Product performance based on sales and reviews.
+- 👤 Customer order history.
+- 🏆 Top-selling products for artisan performance analysis.
 
-Examples include:
-
-- Product performance based on sales and reviews.
-- Customer order history.
-- Top-selling products for artisan performance analysis.
-
-**Example – TopSellingProducts View**
+**Example: TopSellingProducts View**
 
 ```sql
 CREATE VIEW TopSellingProducts AS
@@ -158,72 +172,85 @@ GROUP BY
 ORDER BY Total_Sales DESC;
 ```
 
-*Note: The SQL examples are taken from the project report. Actual execution depends on the final database schema and table relationships.*
+> 💡 The SQL examples are taken from the project report. Actual execution depends on the final database schema and table relationships.
 
-## Technologies Used
+## 🛠️ Technologies Used
 
-- **MySQL** – Relational database management.
-- **phpMyAdmin** – Database administration and SQL execution.
-- **XAMPP** – Local server environment.
-- **SQL** – Database queries, procedures, triggers, and views.
-- **Lucidchart** – ER diagram design.
+| Technology | Purpose |
+|---|---|
+| 🐬 MySQL | Relational Database Management |
+| 🖥️ phpMyAdmin | Database Administration |
+| ⚡ XAMPP | Local Server Environment |
+| 💾 SQL | Queries, Procedures, Triggers & Views |
+| 📐 Lucidchart | ER Diagram Design |
 
-## Testing and Performance Analysis
+## 🧪 Testing & Performance Analysis
 
-The database was tested through different operations and simulated e-commerce scenarios.
+The database was tested using different operations and simulated e-commerce scenarios.
 
-Testing included:
+**Testing included:**
+- ✅ Customer, seller, and product record management.
+- ✅ Order placement and payment-related operations.
+- ✅ Inventory updates through triggers.
+- ✅ Stored procedure execution.
+- ✅ SQL view creation and data retrieval.
+- ✅ Relational constraints and data consistency validation.
 
-- Customer, seller, and product record management.
-- Order placement and payment-related operations.
-- Inventory updates through triggers.
-- Stored procedure execution.
-- View creation and data retrieval.
-- Data consistency and relational constraint validation.
+**Performance observations:**
+- Primary-key and foreign-key indexing helped improve data retrieval.
+- Stored procedures simplified repetitive operations.
+- Database normalization helped reduce unnecessary data redundancy.
 
-Performance analysis focused on query execution, bulk insertion, and trigger behavior. Primary-key and foreign-key indexing helped improve data retrieval, while normalization reduced unnecessary data redundancy.
+## 🏆 Project Outcomes
 
-## Project Outcomes
+Through this project, we successfully demonstrated:
 
-- Designed and implemented a relational database for an artisan e-commerce platform.
-- Organized customer, seller, product, order, payment, and shipment information.
-- Applied database normalization and relational constraints.
-- Automated selected operations using stored procedures and triggers.
-- Developed SQL views for reporting and business insights.
-- Demonstrated practical applications of DBMS concepts in an e-commerce scenario.
+- A structured relational database for an artisan e-commerce platform.
+- Efficient organization of customer, seller, product, order, and shipment data.
+- Practical implementation of database normalization and relational constraints.
+- Automation using stored procedures and triggers.
+- Simplified reporting through SQL views.
+- Real-world applications of Database Management System concepts.
 
-## Limitations
+## ⚠️ Limitations
 
 - No customer-facing or administrator frontend was developed.
 - The database was not stress-tested under high transaction volumes.
 - Real payment gateway integration was not implemented.
-- Further validation is required before production deployment.
+- Additional security and production-level validation are required.
 
-## Future Improvements
+## 🚀 Future Improvements
 
-- Develop a frontend for customers, sellers, and administrators.
-- Integrate a secure backend application.
-- Connect real payment gateways.
-- Improve scalability and transaction handling.
-- Introduce advanced sales and product analytics.
-- Develop a dedicated mobile application.
+- 🌐 Develop a complete frontend for customers, sellers, and administrators.
+- 🔗 Integrate a secure backend application.
+- 💳 Connect real payment gateways.
+- 📈 Introduce advanced sales and product analytics.
+- 📱 Develop a dedicated mobile application.
+- ⚡ Improve database scalability and transaction handling.
 
-## Academic Information
+## 🎓 Academic Information
 
-- **Project Name:** Craftique – Artisan & Handmade Goods E-commerce Website
-- **Course:** Database Management System Lab
-- **Department:** Computer Science and Engineering
-- **Institution:** Daffodil International University
-- **Supervisor:** Md. Shah Jalal, Senior Lecturer, Department of CSE
-- **Submission Date:** December 10, 2024
+| Information | Details |
+|---|---|
+| **Project Name** | Craftique – Artisan & Handmade Goods E-commerce Website |
+| **Course** | Database Management System Lab |
+| **Department** | Computer Science and Engineering |
+| **Institution** | Daffodil International University |
+| **Submission Date** | December 10, 2024 |
 
-## References
+## 📚 References
 
-1. [Artisan Entrepreneurship: A Systematic Literature Review and Research Agenda](https://www.researchgate.net/publication/325132814_Artisan_entrepreneurship_a_systematic_literature_review_and_research_agenda)
+1. [Artisan Entrepreneurship – A Systematic Literature Review](https://www.researchgate.net/publication/325132814_Artisan_entrepreneurship_a_systematic_literature_review_and_research_agenda)
 2. [MySQL Reference Manual](https://dev.mysql.com/doc/)
 3. [phpMyAdmin Documentation](https://docs.phpmyadmin.net/)
 4. [XAMPP Documentation](https://www.apachefriends.org/docs/)
 
 ---
 
-**Craftique – Connecting Creativity, Craftsmanship, and Commerce.**
+<p align="center">
+  <b>🧶 Craftique</b>
+  <br/>
+  <i>Where Every Handmade Product Tells a Story.</i>
+  <br/><br/>
+  ⭐ Designed with creativity and powered by MySQL.
+</p>
