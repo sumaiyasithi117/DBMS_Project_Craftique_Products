@@ -98,6 +98,10 @@ The database was designed using an **Entity-Relationship (ER) Diagram** and conv
 - Relational Integrity
 - Database Normalization
 
+### 🖼️ Entity-Relationship (ER) Diagram
+<img width="1000" height="700" alt="image" src="https://github.com/user-attachments/assets/1b09cca9-77d8-44b5-9e28-988cfac4fbc5" />
+
+
 ## 🧠 SQL Implementation
 
 ### 1️⃣ Stored Procedures
